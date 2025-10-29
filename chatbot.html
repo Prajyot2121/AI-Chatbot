@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>chatbot.AI Chat</title>
+  <link rel="stylesheet" href="chatbot.css">
+  <!-- <script src="https://unpkg.com/feather-icons"></script> -->
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">
+     Chatbot.AI
+    </div>
+    <div class="user-icon" title="Admin">&#128100;</div>
+  </div>
+
+  <div class="screen-container">
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div>
+        <div class="menu" id="menu-btn" title="Toggle Menu">&#9776;</div>
+        <div class="new-chat" id="new-chat-btn" title="Start New Chat">➕ New Chat</div>
+        <div class="recent" id="recent-chats">
+          <p>Recent</p>
+          <!-- Recent chat items will be inserted here -->
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="option" id="help-btn">❓ <span class="option-text">Help</span></div>
+        <div class="option" id="settings-btn">⚙️ <span class="option-text">Settings</span></div>
+      </div>
+    </div>
+
+    <!-- Main chat container -->
+    <div class="container-1">
+      <div class="result" id="chat-results">
+        <!-- Chat messages will appear here -->
+      </div>
+
+      <!-- Search box -->
+      <form class="searchbox" id="chat-form" autocomplete="off">
+        <input type="text" id="chat-input" placeholder="Ask me Anything" aria-label="Ask me Anything" />
+        <button type="submit" title="Send">&#10148;</button>
+      </form>
+
+      <!-- Loading Overlay -->
+      <div class="overlay" id="loading-overlay" style="display:none;">
+        <div class="loader-wrapper">Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>
